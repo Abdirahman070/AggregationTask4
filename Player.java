@@ -1,6 +1,6 @@
 public class Player {
     String name;
-    int age;
+    
     String position;
 
     public Player(String name, int age, String position) {
