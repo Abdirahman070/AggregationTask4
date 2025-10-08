@@ -5,5 +5,6 @@ public class Team {
     public Team(String teamName, String coach) {
         this.teamName = teamName;
         this.coach = coach;
+        this.Titiles=titiles;
     }
 }
